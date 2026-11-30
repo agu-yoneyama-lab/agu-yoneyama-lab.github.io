@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="青山学院大学 米山研究室 UAVグループの配属を希望する学生に対する説明">
+  <link rel="canonical" href="https://agu-yoneyama-lab.github.io/about.html">
+  <title>UAVグループ紹介 | 米山研究室</title>
+  <style>
+    :root {
+      --ink:#12212b; --muted:#5c6a71; --paper:#f5f6f1; --white:#fff;
+      --green:#174f45; --deep:#0c3833; --lime:#c7df9a;
+      --line:rgba(18,33,43,.15); --max:1160px;
+    }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; color:var(--ink); background:var(--paper); font-family:"Yu Gothic","Hiragino Kaku Gothic ProN",Meiryo,sans-serif; line-height:1.9; letter-spacing:.02em; }
+    a { color:inherit; text-decoration:none; }
+    a:focus-visible { outline:3px solid var(--lime); outline-offset:4px; }
+    img { max-width:100%; }
+    .wrap { width:min(calc(100% - 48px),var(--max)); margin-inline:auto; }
+    .topbar { position:absolute; z-index:3; inset:0 0 auto; padding:24px 0; color:white; border-bottom:1px solid rgba(255,255,255,.2); }
+    .topbar .wrap { display:flex; justify-content:space-between; gap:20px; font-weight:700; }
+    .hero { position:relative; min-height:680px; display:flex; align-items:flex-end; color:white; overflow:hidden; background:var(--deep); }
+    .hero img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+    .hero::after { content:""; position:absolute; inset:0; background:linear-gradient(90deg,rgba(5,35,31,.94),rgba(5,35,31,.4)),linear-gradient(0deg,rgba(5,35,31,.68),transparent 65%); }
+    .hero-content { position:relative; z-index:1; padding:180px 0 86px; }
+    .eyebrow,.section-index { margin:0; color:var(--lime); font-size:12px; font-weight:700; letter-spacing:.17em; text-transform:uppercase; }
+    h1,h2,h3 { font-family:"Yu Mincho","Hiragino Mincho ProN",serif; font-weight:500; }
+    h1 { margin:18px 0 0; max-width:880px; font-size:clamp(46px,7vw,82px); line-height:1.22; }
+    .lead { max-width:760px; margin:28px 0 0; color:rgba(255,255,255,.8); font-size:clamp(16px,2vw,20px); }
+    section { padding:40px 0; }
+
+    .section-head { display:block; margin-bottom:20px; }
+    .section-index { color:var(--green); }
+
+    h2 { margin:40px 0 20px; font-size:clamp(26px,5vw,34px); line-height:1.4; }
+    .facts { display:grid; grid-template-columns:repeat(3,1fr); border-top:1px solid var(--line); border-left:1px solid var(--line); }
+    .fact { min-height:245px; padding:34px; border-right:1px solid var(--line); border-bottom:1px solid var(--line); }
+    .fact-label { margin:0; color:var(--green); font-size:12px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; }
+    .fact h3 { margin:48px 0 10px; font-size:30px; }
+    .fact p { margin:0; color:var(--muted); }
+    .cycle { color:white; background:var(--ink); }
+    .cycle .section-index { color:var(--lime); }
+    .cycle-grid { display:grid; grid-template-columns:repeat(3,1fr); border-top:1px solid rgba(255,255,255,.18); border-left:1px solid rgba(255,255,255,.18); }
+    .cycle-step { min-height:270px; padding:32px; border-right:1px solid rgba(255,255,255,.18); border-bottom:1px solid rgba(255,255,255,.18); }
+    .cycle-no { color:var(--lime); font-family:Georgia,serif; }
+    .cycle-step h3 { margin:56px 0 12px; font-size:25px; }
+    .cycle-step p { margin:0; color:rgba(255,255,255,.68); font-size:14px; }
+    .aircraft-grid { display:grid; grid-template-columns:1fr 1fr; gap:22px; }
+    .aircraft { position:relative; min-height:520px; display:flex; align-items:flex-end; overflow:hidden; color:white; background:var(--deep); }
+    .aircraft img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+    .aircraft::after { content:""; position:absolute; inset:0; background:linear-gradient(0deg,rgba(5,35,31,.94),rgba(5,35,31,.12)); }
+    .aircraft div { position:relative; z-index:1; padding:36px; }
+    .aircraft h3 { margin:0 0 10px; font-size:40px; }
+    .aircraft p { margin:0; color:rgba(255,255,255,.75); }
+    .back { display:inline-flex; min-height:44px; align-items:center; margin-top:24px; color:var(--lime); font-weight:700; border-bottom:1px solid rgba(199,223,154,.45); }
+
+    .intro-text {
+      display: grid;
+      grid-template-columns: 0.07fr 1.93fr;
+      gap: 0px;
+    }
+    .intro-text p { grid-column: 2; margin: 0; max-width: none; color: var(--black); font-size: 18px; }
+    .source-note { margin: 28px 0 0px; color: var(--muted); font-size: 13px; }
+    .source-note a { color: var(--green); border-bottom: 1px solid rgba(23,79,69,.35); font-weight: 700;}
+
+    footer { padding:46px 0; color:rgba(255,255,255,.72); background:var(--deep); font-size: 18px;}
+    footer .wrap { display:flex; justify-content:space-between; gap:24px; }
+    @media(max-width:760px) {
+      .wrap { width:min(calc(100% - 32px),var(--max)); }
+      .topbar .wrap { font-size:12px; }
+      .hero { min-height:620px; }
+      .hero-content { padding-bottom:62px; }
+      section { padding:78px 0; }
+      .section-head,.facts,.cycle-grid,.aircraft-grid { grid-template-columns:1fr; }
+      .section-head { gap:30px; }
+      .fact,.cycle-step { min-height:220px; }
+      .aircraft { min-height:430px; }
+      footer .wrap { display:block; }
+    }
+    @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap"><a href="index.html">米山研究室 UAVグループ</a><a href="index.html">トップへ戻る</a></div>
+  </header>
+  <main>
+    <section class="hero">
+      <img src="assets/images/research-scenes/runway-testing.webp" alt="滑走路でUAV飛行試験を行う研究メンバー" width="1800" height="1352">
+      <div class="wrap hero-content">
+        <p class="eyebrow">Yoneyama Laboratory UAV Group</p>
+        <h1>UAV研究を希望する<br>学生へ</h1>
+        <p class="lead">UAVグループへの配属を希望する，もしくは考えている学生への連絡内容です．<br>配属後のミスマッチを防ぐためにもこのページの内容をよく確認してください．</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="group-title">
+      <div class="wrap">
+        <div class="section-head"><h2 id="group-title">・事前に１度は研究室見学に来てください．</h2></div>
+        <div class="intro-text">
+          <p class="source-note">例年12月～1月頃に，３年生に向けた研究室見学を受け付けています．UAV研究を希望する学生は，必ず１度は研究室を訪問してください．
+            UAVグループの主な担当者は高橋助教となりますが，見学の際は米山教授までご連絡ください．<br>
+            なお，この期間以外であっても，大学，学年を問わず研究室見学を随時受け付けています．興味のある方は詳細をご説明しますのでご連絡ください．</p>
+          <p class="source-note">米山教授の連絡先は<a href="mailto:yoneyama@ee.aoyama.ac.jp">こちら</a></p>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <div class="section-head"><h2 id="group-title">・実験参加は原則として修士課程への進学希望者のみです．</h2></div>
+        <div class="intro-text">
+          <p class="source-note">UAVの飛行実験を実施するまでには学ばなければならないことが大量にあります．学部生の内は実験手法の習得が主な取り組みとなり，本格的な実験参加は修士課程進学後となります．
+            したがって，学部での卒業を希望する学生は原則として実験参加をお断りしています．<br>
+          ただし，進学を希望しない学生であっても，UAV研究自体を行うことは可能です．実験参加はできませんが，シミュレーションにて研究を進めてもらいます．</p>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <div class="section-head"><h2 id="group-title">・修士課程への進学希望者は原則として実験に参加してもらいます．</h2></div>
+        <div class="intro-text">
+          <p class="source-note">実験は例年２～３週間かけて実施しています．その間は北海道に滞在することになりますのでご了承ください．
+            実験の様子は<a href="https://youtu.be/1guITJVIKSU" target="_blank" rel="noopener">YouTubeにて公開</a>しています．
+            また，現在は電気通信大学の現在は電気通信大学の<a href="https://sites.google.com/site/tanaka2lab/home" target="_blank" rel="noopener">田中一男研究室</a>と共同で研究を実施しています．
+            そちらのホームページでも実験の様子を公開していますので，合わせてご覧ください．
+          </p>
+        </div>
+      </div>
+
+    </section>
+
+    
+  </main>
+  <footer><div class="wrap"><span>青山学院大学 米山研究室 UAVグループ</span><span></a><a href="index.html">トップへ戻る</a></span></div></footer>
+</body>
+</html>
